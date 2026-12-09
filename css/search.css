@@ -1,0 +1,92 @@
+/* Kurosaw - search page styles (only used by search.html) */
+.bwrap::-webkit-scrollbar{display:none}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding:0 16px}
+.grid .p{width:auto}
+.ssh{display:flex;justify-content:space-between;align-items:baseline;padding:0 18px;margin:24px 0 12px;font-size:20px}
+.va{color:#b79bff;font-weight:700;font-size:16px;cursor:pointer}
+.sr{display:flex;gap:14px;padding:0 10px 0 18px;margin-bottom:14px;align-items:center;cursor:pointer}
+.sth{flex:none;width:44%;max-width:190px;aspect-ratio:16/9;background-size:cover;background-position:center}
+.sin{flex:1;min-width:0}
+.sin b{display:block;font-size:17px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.smeta{color:#8d8d96;font-size:13px;margin:6px 0 10px}
+.skind{font-size:13px;display:flex;flex-direction:column;gap:3px}
+.sty{color:#b79bff}
+.d3{display:flex;flex-direction:column;gap:4px;padding:12px 10px;cursor:pointer}
+.d3 i{width:5px;height:5px;border-radius:50%;background:#bbb}
+.gchip{display:inline-block;margin:10px 18px 0;padding:6px 12px;border-radius:16px;background:#2a2a2f;font-size:13px;cursor:pointer}
+.rsh{display:flex;justify-content:space-between;align-items:center;padding:0 18px;margin:26px 0 14px;font-size:20px}
+.rsi{display:flex;align-items:center;margin:0 18px 10px;background:#232328;height:50px;font-size:15px}
+.rsi span{flex:1;padding-left:14px;cursor:pointer;height:100%;display:flex;align-items:center}
+.rsi svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;margin:0 14px;cursor:pointer;flex:none}
+.spin{width:34px;height:34px;border-radius:50%;border:3px solid #ffffff22;border-top-color:#a78bfa;animation:spn .8s linear infinite;margin:110px auto}
+.gph{background-size:cover;background-position:center;padding-bottom:26px}
+
+/* genre tiles are image-only; selected tile gets a purple ring */
+
+/* ---- Search page (pinned bar + poster wall) ---- */
+.sx{position:sticky;top:0;z-index:5;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;background:var(--pgbg,#0e0e10)}
+.sxbar{display:flex;align-items:center;gap:10px;height:52px;padding:0 6px 0 16px;border-radius:16px;background:#1a1a1e;border:1px solid #2e2e34}
+.sxbar:focus-within{border-color:#a78bfa}
+.sxbar svg{width:20px;height:20px;fill:none;stroke:#bdbdc6;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sxbar input{flex:1;min-width:0;background:none;border:0;outline:0;color:#fff;font-size:16px;font-weight:500;font-family:inherit}
+.sxbar input::placeholder{color:#8d8d96}
+.sxx{display:none;cursor:pointer;padding:4px;box-sizing:content-box}
+.sxbar.has .sxx{display:block}
+.sxd{width:1px;height:24px;background:#34343a;flex:none}
+.sxf{display:flex;align-items:center;gap:4px;height:40px;padding:0 10px 0 8px;background:none;border:0;color:#d6d6de;font-size:15px;font-weight:600;font-family:inherit;cursor:pointer;white-space:nowrap}
+.sxf svg{width:16px;height:16px}
+.sxm{display:none;position:absolute;right:14px;top:calc(66px + env(safe-area-inset-top,0px));width:220px;max-height:60vh;overflow-y:auto;background:#1f1f24;border:1px solid #34343a;border-radius:16px;padding:8px;box-shadow:0 16px 40px #000a}
+.sxm.on{display:block}
+.sxm h6{margin:8px 10px 4px;font-size:11px;letter-spacing:.12em;color:#8d8d96;font-weight:700}
+.sxm div[data-sx]{padding:11px 12px;border-radius:10px;font-size:15px;color:#e8e8ee;cursor:pointer}
+.sxm div[data-sx].sel{background:var(--pu);color:#fff}
+.sxt{padding:8px 16px 12px;font-size:14px;font-weight:800;letter-spacing:.14em;color:#fff}
+#sp.grid{grid-template-columns:repeat(3,1fr);gap:8px;padding:0 12px}
+.sxp{aspect-ratio:2/3;border-radius:10px;background-size:cover;background-position:center;cursor:pointer;overflow:hidden;position:relative}
+.sxp:active{transform:scale(.97)}
+html.sun .sx{background:#ffffff}
+html.sun .sxbar{background:#eeeeee;border-color:#d8d8d8}
+html.sun .sxbar svg{stroke:#555}
+html.sun .sxbar input{color:#000}
+html.sun .sxbar input::placeholder{color:#92928a}
+html.sun .sxd{background:#d0d0d0}
+html.sun .sxf{color:#222}
+html.sun .sxm{background:#f6f6f6;border-color:#d8d8d8;box-shadow:0 16px 40px #0003}
+html.sun .sxm div[data-sx]{color:#222}
+html.sun .sxm div[data-sx].sel{color:#fff}
+html.sun .sxt{color:#000}
+@media (min-width:700px) and (min-height:521px){.sx{top:84px;padding-top:10px}.sxm{top:70px}}
+@media (min-width:1280px) and (min-height:521px){.sx{top:90px}}
+
+/* ---- Search results: Top result + More like this ---- */
+.sxr{grid-column:1/-1;padding:0 4px}
+.sxh{padding:14px 12px 16px;font-size:14px;font-weight:800;letter-spacing:.14em;color:#fff}
+.sxh2{padding-top:30px}
+.sxtop{display:flex;align-items:center;gap:18px;padding:0 12px}
+.sxtp{flex:none;width:30%;max-width:170px;aspect-ratio:2/3;border-radius:14px;background-size:cover;background-position:center;background-color:#1a1a1e;cursor:pointer}
+.sxti{flex:1;min-width:0;cursor:pointer}
+.sxti b{display:block;font-size:20px;line-height:1.2;font-weight:800;text-transform:uppercase;overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+.sxy{display:block;margin-top:12px;font-size:16px;color:#9a9aa2}
+.sxmt{display:block;margin-top:12px;font-size:13.5px;color:#9a9aa2}
+.sxgo{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px 12px 0;height:54px;border-radius:16px;background:#fff;color:#111;font-size:16px;font-weight:800;cursor:pointer}
+.sxgo svg{width:20px;height:20px;fill:currentColor;stroke:none}
+.sxgo:active{transform:scale(.98)}
+.sxmg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 8px}
+.sxr .more{margin:18px 8px 0}
+/* loading skeleton while typing */
+.sxkb{background:#222227;border-radius:10px;animation:sxp 1s ease-in-out infinite alternate}
+.sxk .sxti{display:flex;flex-direction:column;gap:14px;cursor:default}
+.sxk .sxti i{display:block}
+.sxk .sxgo{background:#222227;color:transparent}
+.sxk .sxh{margin:14px 12px 16px;padding:0}
+@keyframes sxp{from{opacity:.55}to{opacity:1}}
+html.sun .sxh{color:#000}
+html.sun .sxy,html.sun .sxmt{color:#72726a}
+html.sun .sxtp{background-color:#eeeeee}
+html.sun .sxgo{background:#111;color:#fff}
+html.sun .sxkb,html.sun .sxk .sxgo{background:#e6e6e6}
+@media (min-width:700px){.sxtp{width:180px}.sxti b{font-size:26px}.sxgo{max-width:420px}}
+
+/* auto-loading sentinel (replaces the Load more button) */
+.sxend{grid-column:1/-1;width:100%;height:1px}
+.sxp{contain:layout paint;content-visibility:auto;contain-intrinsic-size:auto 160px}

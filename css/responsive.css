@@ -1,0 +1,171 @@
+/* Kurosaw - responsive layer. Loaded LAST on every page.
+   Phones (up to 599px) keep the original app layout. Everything below only adds to it for bigger screens.
+   Breakpoints: 600 large phone / small tablet | 900 tablet landscape / laptop | 1280 desktop / MacBook | 1800 big monitor */
+:root{--pad:20px}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow:hidden}
+img,video,iframe{max-width:100%}
+.app{height:100vh;height:100dvh}
+:focus-visible{outline:2px solid #a78bfa;outline-offset:2px}
+button,[data-a],.p,.pcw,.rc,.pc{touch-action:manipulation}
+
+/* shared side padding on every page section */
+.row,.chips,.cpl,.rg,.pgrid{padding-left:var(--pad);padding-right:var(--pad)}
+.sh,.rh{margin-left:var(--pad);margin-right:var(--pad)}
+.nhd,.ctop,.ssh,.rsh,.foot{padding-left:var(--pad);padding-right:var(--pad)}
+.more{grid-column:1/-1}
+
+/* very small phones (old iPhone SE, small Androids) */
+@media (max-width:359px){
+  :root{--pad:14px}
+  .p{width:112px}.pcw,.row .pcw{width:118px}
+  .hero h2{font-size:17px}.tb{font-size:9.5px}.sh{font-size:19px}
+  .eps{grid-template-columns:repeat(5,1fr)}
+}
+
+/* phones in landscape: keep the slider from eating the whole screen */
+@media (orientation:landscape) and (max-height:520px){
+  .hc{aspect-ratio:auto;height:62vh}
+  .tabbar{left:50%;right:auto;width:min(480px,calc(100% - 28px));transform:translateX(-50%)}
+  .ib{max-height:50vh}
+}
+
+/* ---------- 600px+ : large phones, foldables, tablets (portrait) ---------- */
+@media (min-width:600px){
+  :root{--pad:28px}
+  .app{max-width:100%}
+  .hc{aspect-ratio:21/9;max-height:62vh}
+  .hero h2{font-size:26px}
+  .rg,.pgrid{grid-template-columns:repeat(4,1fr);gap:18px 16px}
+  .grid,#plat .grid{grid-template-columns:repeat(3,1fr)!important;gap:18px;padding-left:var(--pad)!important;padding-right:var(--pad)!important}
+  .row .p{width:150px}.row .pcw{width:156px}.row .pc{width:140px}
+  .eps{grid-template-columns:repeat(8,1fr)}
+  .tabbar{left:50%;right:auto;width:min(560px,calc(100% - 28px));transform:translateX(-50%)}
+  .mc{max-width:480px}
+  .bsc{max-width:600px;border-radius:26px}
+  .hnv{top:38%;font-size:56px;width:44px;height:60px}
+  .ib{aspect-ratio:21/9;max-height:52vh}
+  .ic{max-width:1000px;margin-left:auto;margin-right:auto;padding-left:var(--pad);padding-right:var(--pad)}
+  .ic .row{margin-left:calc(var(--pad)*-1);margin-right:calc(var(--pad)*-1)}
+  .ip{width:170px}.itx h2{font-size:28px}
+  #swp{width:min(600px,100%);margin-left:auto;margin-right:auto}
+}
+
+/* ---------- 900px+ : tablets in landscape, laptops ---------- */
+@media (min-width:900px){
+  :root{--pad:40px}
+  .hc{aspect-ratio:2.4/1;max-height:66vh}
+  .hero h2{font-size:32px}
+  .hbt{font-size:15px}.hbt .hwn{padding:12px 24px}
+  .rg,.pgrid{grid-template-columns:repeat(5,1fr);gap:22px 18px}
+  .grid,#plat .grid{grid-template-columns:repeat(4,1fr)!important}
+  .row .p{width:170px}.row .pcw{width:176px}.row .pc{width:156px}
+  .eps{grid-template-columns:repeat(10,1fr)}
+  .sh,.rh{font-size:24px}
+  .tb{flex-direction:row;justify-content:center;gap:8px;font-size:13px}
+  .tb svg{width:20px;height:20px}
+  .ib{aspect-ratio:2.6/1;max-height:48vh}
+  .ic{max-width:1100px}
+  .ip{width:200px}
+  /* watch page: player sized to fit the window, content centred below it */
+  #watch .pl:not(.pfs){width:min(1180px,calc(100% - 2*var(--pad)),calc((100dvh - 150px)*16/9));margin-left:auto;margin-right:auto;border-radius:16px;overflow:hidden}
+  #watch .wt3,#watch .epbx,#watch .wtg{max-width:1180px;margin-left:auto;margin-right:auto}
+  #watch .wtg{width:calc(100% - 2*var(--pad));padding-left:0;padding-right:0}
+  #watch .epbx{width:calc(100% - 2*var(--pad))}
+  #watch .wt3{padding-left:var(--pad);padding-right:var(--pad)}
+  /* single-column feeds get a readable width */
+  .pst,.cmp,.item,.news,.ncd,.note,.nstat{max-width:860px;margin-left:auto;margin-right:auto}
+  .cm,.cb{max-width:860px;width:100%;margin-left:auto;margin-right:auto}
+  .pr-row,.pr-sec{width:calc(100% - 36px);max-width:720px;margin-left:auto;margin-right:auto}
+  .set{max-width:720px;margin-left:auto;margin-right:auto}
+  .ph,.prof{height:auto;padding-bottom:36px}
+  .artw{max-width:860px;margin:0 auto}
+  .cal,.scs{max-width:960px;margin-left:auto;margin-right:auto}
+  .foot{margin-top:50px}
+}
+@media (min-width:900px) and (hover:hover){
+  .p,.pcw,.rc,.col2,.tile{transition:transform .25s ease,box-shadow .25s ease}
+  .p:hover,.pcw:hover,.rc:hover,.col2:hover,.tile:hover{transform:translateY(-5px)}
+  .tb:hover:not(.on){background:rgba(255,255,255,.07);color:#fff}
+  .hbt .hwn:hover,.b:hover,.pbn:hover,.abtn:hover{filter:brightness(1.12)}
+  .sni:hover,.opt:hover,.mi:hover,.sub div:hover{background:#ffffff10}
+  *{scrollbar-width:thin;scrollbar-color:#34343a transparent}
+  .pg,.screen,.row,.hs,.chips,.pages,.mnc{scrollbar-width:thin}
+}
+
+/* ---------- 1280px+ : desktops, MacBook Pro / Air, external monitors ---------- */
+@media (min-width:1280px){
+  :root{--pad:56px}
+  .hc{aspect-ratio:2.7/1;max-height:70vh}
+  .hero h2{font-size:38px}
+  .rg,.pgrid{grid-template-columns:repeat(6,1fr)}
+  .grid,#plat .grid{grid-template-columns:repeat(5,1fr)!important}
+  .row .p{width:190px}.row .pcw{width:196px}.row .pc{width:170px}
+  .eps{grid-template-columns:repeat(12,1fr)}
+  .ib{max-height:52vh}
+  .bento{margin-left:auto;margin-right:auto}
+  .bwrap{padding-left:var(--pad);padding-right:var(--pad)}
+  .pn,.pt2{font-size:15px}
+}
+
+/* ---------- 1800px+ : large / ultra-wide monitors, TVs ---------- */
+@media (min-width:1800px){
+  :root{--pad:80px}
+  .app{max-width:1920px}
+  .rg,.pgrid{grid-template-columns:repeat(8,1fr)}
+  .grid,#plat .grid{grid-template-columns:repeat(6,1fr)!important}
+  .row .p{width:210px}.row .pcw{width:216px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
+/* Continue Watching card width per screen size (phones: one big card with the next one peeking) */
+@media (min-width:600px){.cwc{width:360px}.cwe{width:min(100%,520px)}}
+@media (min-width:900px){.cwc{width:400px}.cwt b{font-size:17px}}
+@media (min-width:1280px){.cwc{width:440px}}
+@media (min-width:1800px){.cwc{width:480px}}
+@media (max-width:359px){.cwpl{width:42px;height:42px}.cwt b{font-size:14px}.cwt small{font-size:12px}}
+
+/* Edit Profile / Edit Avatar sheets: centred panel on tablets and desktops */
+@media (min-width:600px){#epf,#eav{width:min(600px,100%);margin-left:auto;margin-right:auto}}
+@media (min-width:900px){#epf,#eav{top:4vh;border-radius:24px;bottom:4vh;box-shadow:0 20px 60px #000c}}
+
+/* ---------- Tablets, laptops, desktops (NOT phones): one top header = logo | navigation | login / profile picture ----------
+   Phones (and phones in landscape) keep the floating bottom bar. */
+.tbxl,.tbxr{display:none}
+@media (min-width:700px) and (min-height:521px){
+  .tabbar{top:0;bottom:auto;left:0;right:0;width:auto;transform:none;display:flex;align-items:center;justify-content:center;gap:4px;padding:10px 112px 10px 12px;border-radius:0;border:0;border-bottom:1px solid #26262a;background:rgba(14,14,16,.92);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);box-shadow:0 8px 30px #0008}
+  .tbxr{display:flex;align-items:center;gap:10px;position:absolute;right:20px;top:50%;transform:translateY(-50%)}
+  .tbxl{position:absolute;left:20px;top:50%;transform:translateY(-50%)}
+  .tbxl img{height:28px;width:auto;flex:none;display:block;cursor:pointer}
+  .tbxa{font:700 14px system-ui;background:var(--pu);color:#fff;padding:10px 16px;border-radius:22px;cursor:pointer;white-space:nowrap}
+  .tb{flex:0 1 auto;flex-direction:row;align-items:center;justify-content:center;gap:8px;padding:12px 14px;font-size:15px;font-weight:600;border-radius:16px;white-space:nowrap}
+  .tb svg{width:24px;height:24px}
+  .tb .tbav{width:28px;height:28px}
+  #p0 .top,#p0 .hmhd{display:none}
+  .pg{padding-top:92px;padding-bottom:48px}
+  .fab{bottom:calc(30px + env(safe-area-inset-bottom,0px));right:32px}
+  #toast{bottom:40px}
+}
+/* small tablets: only the active tab shows its name */
+@media (min-width:700px) and (max-width:899px) and (min-height:521px){
+  .tb:not(.on){font-size:0;gap:0;padding:12px 16px}
+}
+/* logo shows on every tablet / laptop size */
+@media (min-width:700px) and (min-height:521px){
+  .tabbar{padding-left:190px;padding-right:112px}
+  .tbxl{display:flex}
+}
+/* desktops / MacBooks: bigger bar */
+@media (min-width:1280px) and (min-height:521px){
+  .tabbar{padding:12px 230px;gap:10px}
+  .tbxl{left:28px}.tbxr{right:28px}
+  .tbxl img{height:34px}
+  .tbxa{padding:11px 20px;font-size:15px}
+  .tb{gap:12px;padding:14px 26px;font-size:17px}
+  .tb svg{width:26px;height:26px}
+  .tb .tbav{width:30px;height:30px}
+  .pg{padding-top:96px}
+}

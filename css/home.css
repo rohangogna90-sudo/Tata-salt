@@ -1,0 +1,110 @@
+/* Kurosaw - home page styles (only used by index.html) */
+.hero{flex:0 0 100%;width:100%;scroll-snap-align:start;height:310px;background:linear-gradient(0deg,#050505 4%,transparent 55%),linear-gradient(135deg,#555,#bbb 55%,#222);padding:165px 20px 0;position:relative}
+.hero:nth-child(2){background:linear-gradient(0deg,#050505 4%,transparent 55%),linear-gradient(135deg,#222,#999 50%,#444)}
+.hero:nth-child(3){background:linear-gradient(0deg,#050505 4%,transparent 55%),linear-gradient(135deg,#888,#eee 60%,#333)}
+.hero:nth-child(4){background:linear-gradient(0deg,#050505 4%,transparent 55%),linear-gradient(135deg,#333,#777 50%,#bbb)}
+.hero h2{margin:0 0 4px;font-size:26px}
+.hero p{margin:0 0 12px;font-size:12px;color:#ddd;max-width:260px}
+.dots{position:absolute;bottom:12px;left:0;right:0;display:flex;gap:6px;justify-content:center}
+.dots i{width:6px;height:6px;border-radius:50%;background:#fff6;transition:.2s}
+.dots i.on{width:18px;border-radius:4px;background:#fff}
+.rh{display:flex;align-items:baseline;justify-content:space-between;margin:0 20px 14px;gap:10px}
+.rh .sh{margin:0;font-size:19px}
+.cal{margin:0 16px;background:#18181b;border-radius:18px;padding:14px;border:1px solid #26262a}
+.wt2{display:flex;justify-content:center;gap:20px;font-size:14px;color:#6d6d75;margin-bottom:12px}
+.wt2 span{cursor:pointer}
+.wt2 .on{color:#fff;font-weight:600}
+.dstrip{display:flex;align-items:center;gap:2px;justify-content:space-between;font-size:11px;color:#6d6d75;margin-bottom:12px}
+.dstrip div{flex:1;text-align:center;padding:6px 0;border-radius:10px;cursor:pointer}
+.dstrip small{display:block;font-size:8px;margin-bottom:3px}
+.dstrip .on{color:#fff;background:#2a2a2e}
+.dstrip>span{cursor:pointer;font-size:20px;padding:0 4px;color:#fff}
+.mgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;font-size:12px}
+.mgrid span{padding:8px 0;border-radius:50%;cursor:pointer}
+.mgrid span.on{background:#2a2a2e;color:#fff;font-weight:700}
+.scs{display:flex;flex-direction:column;gap:10px;margin:12px 16px 0}
+.sc{background:#18181b;border:1px solid #26262a;border-radius:16px;padding:14px}
+.sc b{font-size:18px;display:block;margin-bottom:8px}
+.sn{color:#8d8d96;font-size:13px;margin-bottom:10px}
+.pbtn2{display:inline-block;background:var(--pu);padding:5px 12px;border-radius:8px;font-size:11px;cursor:pointer}
+.now{font-size:10px;color:#6d6d75}
+.foot{margin:30px 0 0;padding:26px 20px;background:#08080a;border-top:1px solid #1d1d21}
+.fl{font-family:Georgia,serif;font-size:30px;margin-bottom:18px}
+.fc{display:flex;gap:30px;flex-wrap:wrap;font-size:12px}
+.fc b{display:block;font-size:13px;margin-bottom:8px}
+.fc a{display:block;color:#9a9aa2;margin-bottom:6px;cursor:pointer}
+.soc{display:flex;gap:8px}
+.soc span{width:30px;height:30px;border-radius:50%;border:1px solid #333;display:flex;align-items:center;justify-content:center;font-size:10px;cursor:pointer}
+.col2{flex:none;width:240px;height:140px;border-radius:14px;background:#1b1b1e;position:relative;overflow:hidden;text-align:center;padding-top:16px;font-size:13px;font-weight:600;line-height:1.35;cursor:pointer}
+.fan i{position:absolute;bottom:-26px;width:74px;height:98px;border-radius:8px;box-shadow:0 4px 12px #000a}
+.fan i:nth-child(1){left:20%;transform:rotate(-12deg)}
+.fan i:nth-child(2){left:41%;bottom:-18px;z-index:1}
+.fan i:nth-child(3){left:60%;transform:rotate(12deg)}
+.logo{height:26px;width:auto;display:block;cursor:pointer}
+.col2{isolation:isolate}
+.top .tr{margin-left:auto;display:flex;align-items:center;gap:8px}
+.top .tr small{margin-left:0}
+.hero h2{margin-bottom:14px}
+.hero{background:none!important;height:auto;padding:0 18px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center}
+.hc{width:100%;height:230px;border-radius:26px;background:linear-gradient(135deg,#333,#777 55%,#222) center/cover;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.hero h2{margin:0 0 14px;padding:0 14px;font-size:20px;font-weight:700;text-align:center;color:#fff;text-shadow:0 2px 10px #000}
+.hbt{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:16px;font-size:13px;font-weight:600;color:#fff}
+.hbt span{cursor:pointer;white-space:nowrap}
+.hbt .hwn{background:#6c3bd6;padding:10px 18px;border-radius:10px}
+.dots{position:static;margin:14px 0 6px}
+.dots i{width:9px;height:9px;background:#fff}
+.dots i.on{width:9px;border-radius:50%;background:#6c3bd6}
+
+/* full-width slider */
+.hero{padding:0}
+.hc{height:auto;aspect-ratio:16/9;border-radius:0}
+
+/* Continue Watching */
+#cw .row{scroll-snap-type:x mandatory;scroll-padding-left:var(--pad)}
+.cwc{flex:none;width:100%;aspect-ratio:16/9;border-radius:6px;position:relative;overflow:hidden;cursor:pointer;scroll-snap-align:start;background:#1b1b1e center/cover no-repeat}
+.cwc::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.12) 30%,rgba(0,0,0,.82))}
+.cwb{position:absolute;left:0;right:0;bottom:4px;display:flex;align-items:center;gap:12px;padding:0 12px 10px}
+.cwpl{flex:none;width:52px;height:52px;border-radius:50%;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center}
+.cwpl svg{width:26px;height:26px;fill:#fff}
+.cwt{min-width:0;flex:1}
+.cwt b{display:block;font-size:16px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 6px #000}
+.cwt small{display:block;font-size:14px;color:#cfcfd6;margin-top:2px}
+.cwm{flex:none;align-self:flex-end;background:rgba(0,0,0,.72);padding:4px 8px;font-size:12px;border-radius:3px;white-space:nowrap}
+.cwp{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.28)}
+.cwp i{display:block;height:100%;background:var(--pu)}
+.cwd{position:absolute;top:6px;right:6px;z-index:2;width:38px;height:38px;display:flex;flex-direction:column;gap:3px;align-items:center;justify-content:center}
+.cwd i{width:4px;height:4px;border-radius:50%;background:#e4e4ea}
+.cwe{flex:none;width:100%;padding:34px 20px;border-radius:12px;background:#18181b;border:1px dashed #2f2f35;color:#8d8d96;font-size:14px;text-align:center;line-height:1.5}
+
+/* square hero button */
+.hbt .hwn{border-radius:6px}
+
+/* slider artwork fades into the page at the top and bottom */
+.hc{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 22%,#000 72%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 22%,#000 72%,transparent 100%)}
+
+/* cream (sun) theme: the slider is NOT blended into the page, only in the dark theme */
+html.sun .hc{-webkit-mask-image:none;mask-image:none}
+
+/* home header = same look as Lounge (logo + pill with search / settings / Dark switch) */
+.hmhd.lg{max-width:none;padding-bottom:0}
+.hmhd .lg-top{position:relative}
+
+/* bigger hero slider; no language label under home posters */
+.hc{aspect-ratio:16/9}
+#p0 .pl2{display:none}
+
+/* white theme: readable hero button text and slider dots */
+html.sun .hbt .hwn{color:#fff}
+html.sun .dots i{background:#cfcfcf}
+html.sun .dots i.on{background:#6c3bd6}
+
+/* rounded home slider: card-style corners, no top/bottom fade */
+.hero{padding:0 14px;box-sizing:border-box}
+.hc{border-radius:22px;-webkit-mask-image:none;mask-image:none}
+
+/* info + watch pages: no on-screen back button, no custom fullscreen button */
+body[data-sub] #info>.bk,body[data-sub] #watch>.bk,body[data-sub] #watch .pfsbtn{display:none!important}
+
+/* home footer (same look as the Lounge footer) */
+.hm-foot{margin-top:calc(var(--u)*60);padding-bottom:calc(var(--u)*320);border-top:calc(var(--u)*2) solid var(--lg-line)}
+.lg-so{text-decoration:none}
